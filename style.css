@@ -1,0 +1,392 @@
+:root {
+    /* Palet warna tema biru gelap dan hijau cair */
+    --primary-color: #64FFDA; /* Hijau Pudina Terang (Aksen Utama) */
+    --dark-color: #0A1931;    /* Latar Belakang Utama (Biru Laut Dalam) */
+    --light-color: #EAEAEA;   /* Warna Teks Utama (Putih Pudar) */
+    --background-color: #162B4D; /* Latar Belakang Seksyen (Biru Gelap) */
+    --border-color: rgba(100, 255, 218, 0.2); /* Warna Border dengan tona hijau */
+    --shadow-color: rgba(0, 0, 0, 0.3);
+}
+
+body {
+    /* Menggunakan font Poppins yang lebih moden */
+    font-family: 'Nunito', sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    /* Menggunakan pemboleh ubah warna untuk konsistensi */
+    background-color: var(--dark-color);
+    color: var(--light-color);
+}
+
+/* Penggayaan untuk senarai (point form) */
+section ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.container {
+    width: 85%;
+    max-width: 1100px;
+    margin: auto;
+    overflow: hidden;
+}
+
+header {
+    background: var(--background-color);
+    color: #fff;
+    padding: 1rem 0;
+    border-bottom: var(--primary-color) 4px solid;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header a {
+    color: #fff;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 16px;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Butang Hamburger */
+#menu-toggle {
+    display: none; /* Sembunyi pada desktop */
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+}
+
+#menu-toggle .bar {
+    display: block;
+    width: 25px;
+    height: 3px;
+    margin: 5px auto;
+    background-color: #fff;
+    transition: all 0.3s ease-in-out;
+}
+
+header ul {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+header li {
+    display: inline;
+    padding: 0 20px;
+}
+
+header li a:hover {
+    color: var(--primary-color);
+}
+
+header #branding h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+/* Showcase Area */
+#showcase {
+    min-height: 400px;
+    background: url('https://images.unsplash.com/photo-1521587514292-5a3d2823a3e8?q=80&w=2070&auto=format&fit=crop') no-repeat center center/cover;
+    /* Tambah baris ini untuk kesan parallax */
+    background-attachment: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+}
+
+#showcase .overlay {
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 2rem;
+    border-radius: 10px;
+}
+
+#showcase h1 {
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+#showcase p {
+    font-size: 20px;
+}
+
+/* Sections */
+section {
+    padding: 4rem 25px; /* Menambah ruang atas dan bawah */
+    margin: 0; /* Membuang margin untuk latar belakang penuh */
+    background: var(--background-color);
+    border-radius: 8px;
+    box-shadow: 0 4px 15px var(--shadow-color);
+}
+
+/* Memberi latar belakang berbeza untuk seksyen ganjil dan genap */
+main > section:nth-child(even) {
+    background: var(--dark-color);
+}
+
+section h2 {
+    color: var(--primary-color);
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 10px;
+    text-align: center; /* Menengahkan tajuk seksyen */
+    margin-bottom: 2rem;
+}
+
+/* Gaya untuk kad info, peralatan, dan teknik */
+.info-grid,
+.peralatan-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.info-card,
+.peralatan-grid article {
+    background-color: var(--dark-color);
+    padding: 1.5rem;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: center;
+}
+
+main > section:nth-child(even) .info-card,
+main > section:nth-child(even) .peralatan-grid article {
+    background-color: var(--background-color);
+}
+
+.info-card:hover,
+.peralatan-grid article:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px var(--shadow-color);
+    border-color: var(--primary-color);
+}
+
+.info-card .info-icon { margin-bottom: 1rem; }
+.info-card .info-icon svg { width: 48px; height: 48px; color: var(--primary-color); }
+.info-card h3,
+.peralatan-grid article h3 { margin-bottom: 0.5rem; color: var(--primary-color); font-size: 1.1rem; }
+.info-card p,
+.peralatan-grid article p { font-size: 0.95rem; }
+
+/* Gaya Khas untuk "Peralatan Kegemaran Saya" untuk mengasingkannya */
+.favorite-equipment-grid {
+    display: grid;
+    /* Memastikan grid mempunyai 2 lajur pada skrin besar untuk lebih fokus */
+    grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.favorite-equipment-grid article {
+    /* Mengambil gaya asas kad tetapi dengan beberapa perubahan */
+    background-color: var(--dark-color);
+    padding: 2rem;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    /* Perbezaan utama: jajaran teks ke kiri dan susun atur flex */
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+}
+
+main > section:nth-child(even) .favorite-equipment-grid article {
+    background-color: var(--background-color);
+}
+
+.favorite-equipment-grid article:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px var(--shadow-color);
+    border-color: var(--primary-color);
+}
+
+.favorite-equipment-grid .item-icon { margin-bottom: 1rem; }
+.favorite-equipment-grid .item-icon svg { width: 40px; height: 40px; color: var(--primary-color); }
+
+.favorite-equipment-grid article h3 { margin-bottom: 0.5rem; color: var(--primary-color); font-size: 1.2rem; }
+.favorite-equipment-grid article p { font-size: 0.95rem; }
+
+/* Bahagian Pemain Idola */
+.pemain-idola {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 2.5rem;
+    text-align: left;
+}
+
+.pemain-idola img {
+    flex: 1 1 300px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.pemain-idola-info {
+    flex: 2 1 400px;
+}
+
+/* Susun atur untuk Galeri */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1rem;
+    margin-top: 2rem;
+}
+.gallery figure {
+    margin: 0;
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+}
+.gallery img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+.gallery figure:hover img {
+    transform: scale(1.05);
+}
+.gallery figcaption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+    color: var(--light-color);
+    padding: 1.5rem 1rem 1rem;
+    font-size: 0.9rem;
+    opacity: 0;
+    transform: translateY(100%);
+    transition: opacity 0.4s ease, transform 0.4s ease;
+}
+.gallery figure:hover figcaption {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Gaya untuk Video Responsif */
+.video-container {
+    position: relative;
+    padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+    height: 0;
+    overflow: hidden;
+    max-width: 900px; /* Hadkan lebar maksimum video */
+    background: #000;
+    border-radius: 8px;
+    margin: 0 auto; /* Tengahkan bekas video */
+    box-shadow: 0 4px 15px var(--shadow-color);
+}
+
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* Marquee / Sepanduk Tatal */
+.marquee-container {
+    background-color: var(--primary-color);
+    color: var(--dark-color);
+    padding: 1rem 0;
+    overflow: hidden;
+    white-space: nowrap;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.marquee-content {
+    display: inline-block;
+    padding-left: 100%;
+    animation: marquee 20s linear infinite;
+}
+
+.marquee-content span {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin: 0 2rem;
+}
+
+@keyframes marquee {
+    0%   { transform: translateX(0); }
+    100% { transform: translateX(-100%); }
+}
+
+/* Footer */
+footer {
+    background: var(--dark-color);
+    color: #fff;
+    text-align: center;
+    padding: 2rem;
+    margin-top: 20px;
+}
+
+/* Reka Bentuk Responsif */
+@media(max-width: 768px) {
+    .pemain-idola {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #menu-toggle {
+        display: block; /* Paparkan butang pada skrin kecil */
+        position: absolute;
+        right: 20px;
+        top: 50%;
+        transform: translateY(-50%);
+        z-index: 102;
+    }
+
+    header nav ul {
+        position: fixed;
+        top: 0;
+        right: 0;
+        width: 70%;
+        height: 100vh;
+        background: var(--background-color);
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        transform: translateX(100%);
+        transition: transform 0.4s ease-in-out;
+        z-index: 101;
+    }
+
+    header nav.active ul {
+        transform: translateX(0);
+    }
+
+    header nav ul li {
+        margin: 1.5rem 0;
+    }
+}
+
+/* Animasi Apabila Diskrol */
+.fade-in-section {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+.fade-in-section.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}

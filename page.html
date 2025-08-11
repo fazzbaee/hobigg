@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ms" style="scroll-behavior: smooth;">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Badminton </title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Pautan ke fail CSS luaran -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Pengepala dan Navigasi -->
+    <header>
+        <div class="container">
+            <div id="branding">
+                <h1><a href="#"> <span style="color:var(--primary-color);">Badminton</span></a></h1>
+            </div>
+            <button id="menu-toggle" aria-label="Buka Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <nav id="main-nav">
+                <ul>
+                    <li><a href="#tentang">Mengenai</a></li>
+                    <li><a href="#peralatan">Peralatan</a></li>
+                    <li><a href="#teknik">Petua</a></li>
+                    <li><a href="#idola">Pemain Idola</a></li>
+                    <li><a href="#galeri">Galeri</a></li>
+                    <li><a href="#video">Video</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Bahagian Pameran / Hero -->
+    <section id="showcase">
+        <div class="overlay">
+            <h1>Cinta Pada Setiap Pukulan</h1>
+            <p>Meneroka dunia badminton, satu perlawanan demi satu perlawanan.</p>
+        </div>
+    </section>
+
+    <!-- Bahagian Jenama Marquee -->
+    <div class="marquee-container">
+        <div class="marquee-content">
+            <span>YONEX</span>
+            <span>VICTOR</span>
+            <span>LI-NING</span>
+            <span>RSL</span>
+            <span>ASICS</span>
+            <!-- Diduplikasi untuk gelung yang lancar -->
+            <span>YONEX</span>
+            <span>VICTOR</span>
+            <span>LI-NING</span>
+            <span>RSL</span>
+            <span>ASICS</span>
+        </div>
+    </div>
+
+    <!-- Kandungan Utama -->
+    <main class="container">
+        <!-- Bahagian Mengenai Badminton -->
+        <section id="tentang" class="fade-in-section">
+            <h2 style="text-align: center;">Mengenai Badminton</h2>
+            <div class="info-grid">
+                <div class="info-card">
+                    <div class="info-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg></div>
+                    <h3>Objektif Utama</h3>
+                    <p>Memukul bulu tangkis melepasi jaring agar jatuh di gelanggang lawan dan menghalang mereka melakukan perkara yang sama.</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg></div>
+                    <h3>Sejarah Ringkas</h3>
+                    <p>Berasal dari permainan 'Poona' di India, ia diperkenalkan ke England oleh pegawai tentera British. Nama 'Badminton' diambil sempena Badminton House di Gloucestershire, tempat permainan ini mula dipopularkan pada tahun 1873.</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 17 17 23 15.79 13.88"></polyline></svg></div>
+                    <h3>Sistem Pemarkahan</h3>
+                    <p>Setiap perlawanan dimainkan dalam format 'best of three games' dengan 21 mata. Mata diberikan pada setiap rali. Jika skor terikat 20-20, pemain perlu mendahului dengan 2 mata untuk menang, sehingga had maksimum 30 mata.</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">
+                        <!-- Ikon Hati untuk Manfaat -->
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                    </div>
+                    <h3>Kelebihan & Manfaat</h3>
+                    <p>Ia meningkatkan kesihatan kardiovaskular, membina kekuatan otot, dan melatih ketangkasan. Secara mental, ia adalah cara terbaik untuk melepaskan tekanan, membina fokus, dan memupuk semangat kesukanan.</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">
+                        <!-- Ikon Bintang untuk Tokoh -->
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                    </div>
+                    <h3>Tokoh & Ikon Malaysia</h3>
+                    <p>Malaysia telah melahirkan ramai jaguh dunia seperti lagenda Datuk Lee Chong Wei, kehebatan Sidek bersaudara, dan kini diteruskan oleh pemain seperti Lee Zii Jia & Aaron Chia-Soh Wooi Yik.</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">
+                        <!-- Ikon Dunia -->
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                    </div>
+                    <h3>Pemain Terbaik Dunia</h3>
+                    <p>Persada dunia dihiasi nama besar seperti Viktor Axelsen (Denmark), An Se-young (Korea), dan Chen Qingchen / Jia Yifan (China), membuktikan sifat global sukan ini.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bahagian Peralatan -->
+        <section id="peralatan" class="fade-in-section">
+            <h2>Peralatan Kegemaran Saya</h2>
+            <div class="favorite-equipment-grid">
+                <article>
+                    <div class="item-icon">
+                        <!-- Ikon Raket -->
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="15" cy="9" rx="5" ry="9" transform="rotate(-45 15 9)"></ellipse><line x1="1" y1="23" x2="8" y2="16"></line><line x1="11" y1="11" x2="13" y2="13"></line><line x1="14" y1="8" x2="16" y2="10"></line></svg>
+                    </div>
+                    <h3>Raket</h3>
+                    <p>Saya kini menggunakan raket <strong>Victor Auraspeed 9000</strong>. Raket ini sangat ringan dan laju, membolehkan saya bertindak balas dengan pantas di jaring dan melancarkan serangan balas yang tajam.</p>
+                </article>
+                <article>
+                    <div class="item-icon">
+                        <!-- Ikon Kasut -->
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12V7a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h7"></path><path d="M16 22h5a2 2 0 0 0 2-2v-7a2 2 0 0 0-2-2h-5v9z"></path></svg>
+                    </div>
+                    <h3>Kasut</h3>
+                    <p>Untuk pergerakan di gelanggang, saya mempercayai kasut <strong>Victor A922</strong>. Kasut ini memberikan cengkaman yang kuat di gelanggang dan kusyen yang selesa untuk mengurangkan risiko kecederaan.</p>
+                </article>
+                <article>
+                    <div class="item-icon">
+                        <!-- Ikon Bulu Tangkis -->
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 9l-5-5 5-5"></path><path d="M14 9h7"></path><path d="M9 4l5 5"></path><path d="M9 14l-5 5 5 5"></path><path d="M9 14h12"></path><path d="4 19l5-5"></path></svg>
+                    </div>
+                    <h3>Bulu Tangkis Terbaik</h3>
+                    <p>Pilihan utama saya ialah bulu tangkis <strong>RSL Classic</strong>. Ia menawarkan kualiti penerbangan yang sangat konsisten dan tahan lasak, sesuai untuk latihan intensif dan perlawanan sebenar.</p>
+                </article>
+                <article>
+                    <div class="item-icon">
+                        <!-- Ikon Aksesori (Star) -->
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                    </div>
+                    <h3>Aksesori Lain</h3>
+                    <p>Grip raket yang baik dan wristband penyerap peluh adalah aksesori kecil tetapi penting untuk memastikan keselesaan dan cengkaman yang mantap sepanjang permainan.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Bahagian Teknik Asas -->
+        <section id="teknik" class="fade-in-section">
+            <h2>Petua & Teknik Asas</h2>
+            <div class="peralatan-grid">
+                <article>
+                    <h3>Pegangan Raket (Grip)</h3>
+                    <p>Pastikan anda menggunakan pegangan 'forehand' dan 'backhand' yang betul. Pegangan yang relaks tetapi kemas membolehkan pergerakan pergelangan tangan yang lebih fleksibel untuk pukulan yang lebih berkesan.</p>
+                </article>
+                <article>
+                    <h3>Gerak Kaki (Footwork)</h3>
+                    <p>Latihan gerak kaki adalah kunci untuk meliputi seluruh gelanggang dengan cekap. Sentiasa kembali ke posisi tengah selepas setiap pukulan untuk bersedia bagi pukulan seterusnya.</p>
+                </article>
+                <article>
+                    <h3>Servis</h3>
+                    <p>Kuasai kedua-dua servis tinggi (untuk menolak lawan ke belakang) dan servis rendah (untuk permainan di jaring). Servis yang baik adalah permulaan untuk mengawal rali.</p>
+                </article>
+                <article>
+                    <h3>Kedudukan Badan (Stance)</h3>
+                    <p>Sentiasa berada dalam kedudukan sedia dengan lutut sedikit bengkok dan berat badan di hujung kaki. Ini membolehkan anda bergerak dengan pantas ke mana-mana arah untuk menyambut pukulan lawan.</p>
+                </article>
+                <article>
+                    <h3>Fokus dan Tumpuan</h3>
+                    <p>Badminton bukan sahaja permainan fizikal, tetapi juga mental. Kekal fokus pada setiap mata dan jangan biarkan kesilapan kecil mengganggu tumpuan anda untuk rali seterusnya.</p>
+                </article>
+                <article>
+                    <h3>Latihan Konsisten</h3>
+                    <p>Tiada jalan pintas untuk menjadi mahir. Latihan yang kerap dan berdisiplin akan membina memori otot dan meningkatkan kemahiran anda secara beransur-ansur.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Bahagian Pemain Idola -->
+        <section id="idola" class="fade-in-section">
+            <h2>Pemain Idola Saya</h2>
+            <div class="pemain-idola-container">
+                <div class="pemain-idola">
+                    <img src="lee.webp" alt="Gambar Lee Zii Jia">
+                    <div class="pemain-idola-info">
+                        <h3>Inspirasi: Lee Zii Jia</h3>
+                        <ul>
+                            <li><strong>Gaya Permainan:</strong> Saya mengagumi corak permainannya yang sangat agresif dan tidak mudah berputus asa.</li>
+                            <li><strong>Senjata Utama:</strong> Dikenali dengan pukulan 'smash' lompat (jump smash) yang sangat padu dan tajam.</li>
+                            <li><strong>Pencapaian Terkenal:</strong> Menjuarai All England Open pada tahun 2021 adalah salah satu pencapaian terbesarnya yang menaikkan namanya di persada dunia.</li>
+                            <li><strong>Sumber Motivasi:</strong> Semangat juang beliau yang tinggi di gelanggang sentiasa memberi inspirasi kepada saya untuk berlatih dengan lebih gigih.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bahagian Galeri Foto -->
+        <section id="galeri" class="fade-in-section">
+            <h2>Galeri Kenangan</h2>
+            <div class="gallery">
+                <figure>
+                    <img src="servis.jpg" alt="Pemain badminton sedang membuat servis">
+                    <figcaption>lee chong wei vs lin dan.</figcaption>
+                </figure>
+                <figure>
+                    <img src="england.jpg" alt="Bulu tangkis di atas raket">
+                    <figcaption>lee chong wei menang all england.</figcaption>
+                </figure>
+                <figure>
+                    <img src="aron.jpg" alt="Pemain badminton melompat untuk 'smash'">
+                    <figcaption>beregu terbaik dunia.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- Bahagian Video Perlawanan -->
+        <section id="video" class="fade-in-section">
+            <h2>Video Perlawanan Epik</h2>
+            <p style="text-align: center; max-width: 700px; margin: -1rem auto 2rem auto;">
+                Saksikan salah satu pertembungan sengit antara dua jaguh dunia, Lee Zii Jia (Malaysia) dan Viktor Axelsen (Denmark).
+            </p>
+            <div class="video-container">
+                <iframe 
+                    src="match.mp4" 
+                    title="YouTube video player: Lee Zii Jia vs Viktor Axelsen" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pengaki -->
+    <footer>
+        <p>Hak Cipta &copy; 2024 - Laman Web Hobi Badminton Saya. Dicipta dengan penuh semangat.</p>
+    </footer>
+
+    <!-- Skrip untuk Animasi Skrol -->
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-visible');
+                    // Hentikan pemerhatian selepas animasi dicetuskan sekali
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, {
+            threshold: 0.1 // Cetuskan animasi apabila 10% elemen kelihatan
+        });
+
+        // Pilih semua elemen yang ingin dianimasikan
+        const sectionsToAnimate = document.querySelectorAll('.fade-in-section');
+        // Mula memerhati setiap elemen
+        sectionsToAnimate.forEach((section) => observer.observe(section));
+    </script>
+
+    <!-- Skrip untuk Menu Hamburger -->
+    <script>
+        const menuToggle = document.getElementById('menu-toggle');
+        const mainNav = document.getElementById('main-nav');
+
+        menuToggle.addEventListener('click', () => {
+            mainNav.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
